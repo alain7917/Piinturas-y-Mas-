@@ -1,0 +1,127 @@
+Este proyecto es un programa sencillo en Python por consola para gestionar el stock de una tienda ficticia llamada “Pinturas y Más”.
+
+El objetivo es aplicar los conceptos básicos de Python aprendidos en un curso de introducción, usando un caso realista de negocio.
+
+No utiliza librerías externas ni conceptos avanzados.
+
+Funcionalidades
+
+El programa permite:
+
+Añadir productos
+
+Nombre
+
+Precio
+
+Stock inicial
+
+Vender productos
+
+Seleccionando el producto por nombre
+
+Indicando la cantidad a vender
+
+Comprobando si hay stock suficiente
+
+Ver inventario
+
+Listado de todos los productos
+
+Precio y stock actual
+
+Salir del programa
+
+Todo se gestiona desde un menú interactivo.
+
+Estructura del proyecto
+pinturas_y_mas/
+├── main.py
+└── README.txt
+
+Conceptos de Python utilizados
+
+Este proyecto utiliza únicamente conceptos vistos en un curso básico:
+
+Variables
+
+input()
+
+Conversión de tipos (int, float)
+
+Condicionales (if / elif / else)
+
+Bucles (while, for)
+
+Listas
+
+Diccionarios
+
+Funciones (def, return)
+
+len()
+
+enumerate()
+
+f-strings
+
+Operadores lógicos
+
+Cómo ejecutar el programa
+
+Abre la carpeta del proyecto en VS Code.
+
+Asegúrate de tener Python instalado.
+
+Ejecuta el archivo main.py:
+
+Botón Run
+
+O desde la terminal:
+
+python main.py
+
+Ejemplo de uso
+--- PINTURAS Y MÁS ---
+1. Añadir producto
+2. Vender producto
+3. Ver inventario
+4. Salir
+
+
+Ejemplo de producto:
+
+Nombre: Pintura Blanca
+
+Precio: 12.99 €
+
+Stock: 20 unidades
+
+Objetivo educativo
+
+Este proyecto sirve para:
+
+Practicar lógica básica de programación.
+
+Entender cómo se organiza un programa real.
+
+Aplicar Python a un caso de negocio sencillo.
+
+Sentar las bases para futuros proyectos más avanzados.
+
+Posibles mejoras futuras (no implementadas)
+
+Estas ideas no forman parte del proyecto actual y requieren más conocimientos:
+
+Guardar datos en archivos.
+
+Validar errores automáticamente.
+
+Interfaz gráfica o web.
+
+Automatización o base de datos.
+
+Autor: Alain López Navarro
+
+Proyecto de práctica personal
+Curso de introducción a Python
