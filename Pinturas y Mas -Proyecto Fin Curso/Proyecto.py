@@ -104,13 +104,3 @@ def main():
             print("Opción no válida.")
 
 main()
-
-
-#nose como, pero funciona jajaj ;) 
-
-
-#Gracrias a Rodrigo Montemayor por el curso ahora lo entiendo un poco mejor y voy a por el otro de python mas IA.
-
-
-
-#PD: Gracias a ChatGPT por ayudarme a corregir errores y mejorar el código.
